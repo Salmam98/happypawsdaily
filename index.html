@@ -24,15 +24,37 @@ h1{font-size:clamp(42px,6vw,72px);line-height:1.02;margin:16px 0}
 details{background:#fff;border:1px solid #eadfcd;border-radius:16px;padding:18px 22px;margin:12px 0;font:16px/1.6 Arial}
 summary{font-weight:bold;cursor:pointer}
 footer{background:#10251d;color:#cbd8d0;padding:44px 6vw;font:14px/1.7 Arial}footer a{color:#ffd9a8}
-@media(max-width:800px){.hero,.split{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.hero img{height:420px}nav{display:none}}
-</style></head><body>
+@media(max-width:800px){.hero,.split{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.hero img{height:420px}nav{display:none}body{padding-bottom:76px}}
+.stickybar{display:none}
+@media(max-width:800px){.stickybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#17352bee;backdrop-filter:blur(6px);padding:12px 16px calc(12px + env(safe-area-inset-bottom));align-items:center;gap:12px}
+.stickybar p{margin:0;color:#fff;font:700 14px/1.3 Arial;flex:1}
+.stickybar a{background:#e08a2e;color:#fff;text-decoration:none;font:700 16px Arial;padding:14px 20px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 20px #0006}}
+</style>
+<script>
+/* ============================================================
+   META PIXEL ID — paste the Pixel ID from Events Manager here.
+   Leave empty ("") until then: page works normally, no errors,
+   no tracking fires. Example: var META_PIXEL_ID = "1234567890";
+   ============================================================ */
+var META_PIXEL_ID = "";
+if (META_PIXEL_ID) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', META_PIXEL_ID);
+  fbq('track', 'PageView');
+}
+</script>
+</head><body>
 <div class="top">Affiliate disclosure: Happy Paws Daily may earn a commission if you buy through links on this page, at no extra cost to you.</div>
 <header><div class="logo">Happy Paws <span>Daily</span></div><nav><a href="#games">The Games</a><a href="#inside">What's Inside</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav></header>
 <section class="hero"><div>
-<div class="eyebrow">Force-free enrichment</div>
-<h1>Brain games dogs love to play.</h1>
-<p class="lead">Brain Training for Dogs is a step-by-step program of 21 gentle brain games created by Adrienne Farricelli, a CPDT-KA certified professional dog trainer. Short, playful sessions you can do at home — no harsh methods, no special equipment to start.</p>
-<a class="btn" href="https://c7515iqip5ueatawt5wg-y067u.hop.clickbank.net/?&amp;tid=fbad1" rel="nofollow sponsored">See How It Works →</a>
+<div class="eyebrow">Dog training that feels like play</div>
+<h1>A bored mind finds trouble.</h1>
+<p class="lead">Walks aren&rsquo;t enough &mdash; train the mind. Brain Training for Dogs is a step-by-step program of 21 gentle brain games created by Adrienne Farricelli, a CPDT-KA certified professional dog trainer. Short, playful sessions you can do at home — no harsh methods, no special equipment to start.</p>
+<a class="btn cta" href="https://c7515iqip5ueatawt5wg-y067u.hop.clickbank.net/?&amp;tid=fbad1" rel="nofollow sponsored">See the 21 Games →</a>
 <p class="note">You will be taken to the official Brain Training for Dogs website. Price and guarantee details are shown there before you buy.</p>
 </div><img src="assets/hero.jpg" alt="Golden retriever paying attention during a gentle training game at home"></section>
 <section class="cards" id="games">
@@ -44,10 +66,11 @@ footer{background:#10251d;color:#cbd8d0;padding:44px 6vw;font:14px/1.7 Arial}foo
 <div><h2>What you get inside</h2>
 <ul><li>Step-by-step game instructions with photos</li><li>Games for puppies, adult dogs, and seniors</li><li>Obedience foundations taught through play</li><li>Access from your phone, tablet, or computer</li></ul>
 <p>Every dog learns at their own pace. This program is educational enrichment — it is not a substitute for a veterinarian or a qualified behavior professional if your dog has a medical or serious behavior concern.</p>
-<a class="btn" href="https://c7515iqip5ueatawt5wg-y067u.hop.clickbank.net/?&amp;tid=fbad1" rel="nofollow sponsored">Visit the Official Site →</a></div></section>
+<a class="btn cta" href="https://c7515iqip5ueatawt5wg-y067u.hop.clickbank.net/?&amp;tid=fbad1" rel="nofollow sponsored">See the 21 Games →</a></div></section>
 <section class="faq" id="faq"><h2>Common questions</h2>
 <details><summary>Who created Brain Training for Dogs?</summary><p>Adrienne Farricelli, a CPDT-KA certified professional dog trainer. Happy Paws Daily is an independent affiliate and is not the trainer or product owner.</p></details>
 <details><summary>Do I need special equipment?</summary><p>Most games start with everyday household items and treats. The program explains what each game needs.</p></details>
+<details><summary>Is it suitable for puppies and senior dogs?</summary><p>The games progress through levels from simple starter games to advanced challenges, and sessions are short (10&ndash;15 minutes), so you can start at the level that suits your dog and build up at their pace.</p></details>
 <details><summary>How do I buy?</summary><p>Use the button on this page to go to the official website, where current pricing, terms, and any money-back guarantee are shown before checkout.</p></details>
 </section>
 <footer id="contact">
@@ -56,4 +79,18 @@ footer{background:#10251d;color:#cbd8d0;padding:44px 6vw;font:14px/1.7 Arial}foo
 <p id="privacy"><strong>Privacy:</strong> This page does not sell personal information. If analytics or advertising cookies are enabled when this page is published, they are used only to measure visits and ad performance, and you can block cookies in your browser settings.</p>
 <p id="terms"><strong>Terms:</strong> Content on this page is general information about a third-party product. Purchases are made on the vendor's website under the vendor's terms. Results vary by dog; no outcome is promised or guaranteed.</p>
 <p>© 2026 Happy Paws Daily. Brain Training for Dogs is a product of its respective owner.</p>
-</footer></body></html>
+</footer>
+<div class="stickybar"><p>21 brain games &middot; 10&ndash;15 min a day</p><a class="cta" href="https://c7515iqip5ueatawt5wg-y067u.hop.clickbank.net/?&amp;tid=fbad1" rel="nofollow sponsored">See the 21 Games →</a></div>
+<script>
+(function(){
+  var src = new URLSearchParams(window.location.search).get('src');
+  var tid = (src === 'c7') ? 'fbad7' : (src === 'c8') ? 'fbad8' : 'fbad1';
+  document.querySelectorAll('a.cta').forEach(function(a){
+    a.href = 'https://c7515iqip5ueatawt5wg-y067u.hop.clickbank.net/?&tid=' + tid;
+    a.addEventListener('click', function(){
+      if (window.fbq) { fbq('trackCustom', 'BridgeCTA', {tid: tid}); fbq('track', 'Lead'); }
+    });
+  });
+})();
+</script>
+</body></html>
